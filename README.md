@@ -1,2 +1,1 @@
-# BetterFlatWorld
-Coming Soon :)
+FlatWorld but Better (in my opinion lol)
